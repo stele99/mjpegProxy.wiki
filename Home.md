@@ -1,3 +1,4 @@
+# Motion JPEG Python Webcam proxy Server with Authentication
 ## Overview
 Here you can find a small and leightweight python (2) webserver which can retrieve images (snapshots) from various ip cameras or webcams and build a motion jpeg stream on it.
 It runs on a raspberry or can be run as well on another device supporting python.
