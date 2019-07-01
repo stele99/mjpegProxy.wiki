@@ -15,7 +15,7 @@ It runs on a raspberry or can be run as well on another device supporting python
 You can access the server: http://<yourIP>:8085/
 
 ## Security
-As this is based on the simple Functionality of Python i would at least purpose to do the following if you consider to connect this to the public internet:
+As this is based on the simple webserver functionality of Python, i would at least recommend to do the following (if you consider to connect this to the public internet):
 1. activate authentication
 2. use NGINX as a reverse proxy with SSL Encryption
 3. do not run unter root / admin users (not pi)
